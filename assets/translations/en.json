@@ -1,0 +1,11 @@
+{
+  "app_name": "Translator",
+  "app_subtitle": "Translate your text into different languages easily",
+  "translate_from": "Translate from",
+  "auto_detect": "Detect Language Automatically",
+  "enter_text": "Enter text here...",
+  "translate": "Translate",
+  "translation": "Translation",
+  "translation_result": "Your translation will appear here...",
+  "app_language":"App Language"
+}

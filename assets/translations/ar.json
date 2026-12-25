@@ -1,0 +1,11 @@
+{
+  "app_name": "المترجم",
+  "app_subtitle": "ترجم النصوص إلى لغات مختلفة بكل سهولة",
+  "translate_from": "الترجمة من",
+  "auto_detect": "اكتشاف اللغة تلقائياً",
+  "enter_text": "اكتب النص هنا...",
+  "translate": "ترجم الآن",
+  "translation": "الترجمة",
+  "translation_result": "ستظهر الترجمة هنا...",
+  "app_language": "لغة التطبيق"
+}
