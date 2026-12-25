@@ -1,4 +1,4 @@
-<img width="846" height="1600" alt="image" src="https://github.com/user-attachments/assets/68f7dd27-76ef-4096-8a74-06cce033f786" /><img width="846" height="1600" alt="image" src="https://github.com/user-attachments/assets/b2fd87a8-ec49-45d9-acec-e08756d97e99" /># Lingua – Translation App 🌍
+# Lingua – Translation App 🌍
 
 A Flutter translation application designed to translate text from Arabic to English بسهولة وسرعة.
 
@@ -6,8 +6,8 @@ A Flutter translation application designed to translate text from Arabic to Engl
 
 <!-- Add your application screenshot here -->
 
-![Lingua App Screenshot](<img width="846" height="1600" alt="image" src="https://github.com/user-attachments/assets/3c51aef3-139e-482f-912d-ded818ebffc4" />
-_<img width="746" height="1600" alt="image" src="https://github.com/user-attachments/assets/21d98307-615c-47ae-9681-5affa9fb92e8" />
+![Lingua App Screenshot](<img width="846" height="1600" alt="image" src="https://github.com/user-attachments/assets/6b4e62ee-28ba-4daa-855d-4a6a9f30ff0d" />
+_<img width="843" height="1600" alt="image" src="https://github.com/user-attachments/assets/dcacc371-2139-4eb5-93c4-9a7031a9c550" />
 )
 
 ## ✨ Features
